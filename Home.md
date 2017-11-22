@@ -10,4 +10,4 @@ Participants of the contract initialize the table with all users connected who d
 - They verify that every hash number received fits well with  number + salt received by the same user.  
 - After we calcul :  
    for  Num ∈ [numbers received] (Σ(Num mod (size of possible TTP table)) mod (size of possible TTP table).  
--For the end they send the result for verify they have all the same and initialise the ttp with this number that match with the TTP.   
+- For the end they send the result for verify they have all the same and initialise the ttp with this number that match with the TTP.   
