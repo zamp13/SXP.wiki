@@ -2,7 +2,7 @@
 
 ## Role  
 
-The ProtocoleChooseTrent use need a solid hashing method. For this we create the protocol Class, which can generate salt, calculate the hash and check that the hash and number match.
+The ProtocoleChooseTrent use need a solid hashing method. For this we create the protocol Class, which can generate salt, calculate the hash and check that the hash and number are coincide..
 
 ## Implementation
 
