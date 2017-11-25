@@ -2,14 +2,14 @@
 
 ## Role  
 
-The ProtocoleChooseTrent use need a solid hashing method. For this we create a Class protocol which can generate salt calculate a hash and verify if hash and number match.  
+The ProtocoleChooseTrent use need a solid hashing method. For this we create the protocol Class, which can generate salt, calculate the hash and check that the hash and number match.
 
 ## Implementation
 
-We have implement 3 method :  
-* calculateHash which calculate the Hash of a number with his salt  
-* verifyPassword which verify that Hash of a number with his salt match with a number (or password).This method use comparePasswords which compare two hash.
-* generateSalt which generate random salt 
+We have to implement 3 method :  
+* calculateHash which calculate the Hash of the number with his salt  
+* verifyPassword which verify that Hash of the number with his salt coincide with this number (or password).This method use comparePasswords which compares two hash.
+* generateSalt which generates random salt 
 * Other method are for test.
 
 ## Upgrade  
