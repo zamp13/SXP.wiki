@@ -7,9 +7,9 @@ The ProtocoleChooseTrent use need a solid hashing method. For this we create the
 ## Implementation
 
 We have to implement 3 method :  
-* calculateHash which calculate the Hash of the number with his salt.  
-* verifyPassword which verify that Hash of the number with his salt coincide with this number (or password).This method use comparePasswords which compares two hash.
-* generateSalt which generates random salt. 
+* CalculateHash which calculate the Hash of the number with his salt.  
+* VerifyPassword which verify that Hash of the number with his salt coincide with this number (or password).This method use comparePasswords which compares two hash.
+* GenerateSalt which generates random salt. 
 * Other method are for test.
 
 ## Upgrade  
