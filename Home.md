@@ -18,5 +18,5 @@ We kept all the methods except the setuplistenners method where all algorithm of
 1. Recovery of connected users who don't take a part in the exchange but who can therefor be potential TTP. In case of disagreement on this list everyone will add the users not appearing in his list for then to have the more biggest list.
 Improvement will bring: Here the problem arises, if is it possible that users stay connected for the exchange or no? Should be found the way to recover connected users with a high average connection time for to be sure which they will stay connected. But even this method could not be infallible and could advantaged the people who know most connected users. We haven't yet found the better method for decide this.
 
-2. 
+2. The messages exchange: at first it sends the message then wait to have everything received for send the verification message before starting again. Then when it has received all the numbers and before doing the calculation their salts verifies that everything is correspond for to make the calculation allowing to choose the TTP. Then they check that everyone initialized the same TTP. In case of resulting the problem from one attempt, the contract is canceled.
 
