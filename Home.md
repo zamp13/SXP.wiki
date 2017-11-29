@@ -13,7 +13,7 @@ Participants of the contract initialize the table with all users connected who d
 - For the end they send the result for verify they have all the same and initialise the ttp with this number that match with the TTP.   
 ### Implementation  
 
-At first for the implementation we created the class specifying the structure to store messages containing of hashes, salts and number, so then there we can them compared.
+At first for the implementation we created the class specifying the structure ([InfoChooseTrent](https://github.com/zamp13/SXP/wiki/InfoChooseTrent)) to store messages containing of hashes, salts and number, so then there we can them compared.
 We kept all the methods except the setuplistenners method where all algorithm of our protocol is developed. Than step by step we look how it works and then we can see which improvements are possible to do.
 1. Recovery of connected users who don't take a part in the exchange but who can therefor be potential TTP. In case of disagreement on this list everyone will add the users not appearing in his list for then to have the more biggest list.
 Improvement will bring: Here the problem arises, if is it possible that users stay connected for the exchange or no? Should be found the way to recover connected users with a high average connection time for to be sure which they will stay connected. But even this method could not be infallible and could advantaged the people who know most connected users. We haven't yet found the better method for decide this.
