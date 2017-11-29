@@ -15,5 +15,4 @@ We have to implement 3 method :
 ## Upgrade  
 
 We use the protocol SHA-512 for the hashing method, it's one of the best protocols and no "collision" for this moment. But But if one day collision will be find, that make the protocol HS, we can easily change the protocol, we need just to change ALGORITHM = "SHA-512" by the new version of SHA ( or change the "classe digeste" ).  
-If you want protect more this hashing you can increase the number of ITERATIONS.
-
+If you want protect more this hashing you can increase the number of iterations(ITERATIONS) and the size of salt (SALT_SIZE).
