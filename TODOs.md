@@ -1,7 +1,7 @@
 # TODOs
 
-1. Pour ce qui est de notre protocole on peut améliorer le choix du tableau des TTP possible comme expliqué dans [InfoChooseTrent](https://github.com/zamp13/SXP/wiki/InfoChooseTrent).  
+1. As for our protocol, we can improve the choice of the table of TTP how was explicated in the [InfoChooseTrent](https://github.com/zamp13/SXP/wiki/InfoChooseTrent).  
 
-2. Ajouter un timer, pour ameliorer la solidité de notre protocol, qui empecherait les utilisateurs voulant tricher d'essayer de chercher des collisions dans la table de hash en leur laissant un temps limiter entre chaque echange.
+2. Add the timer, with that we can improve the solidity of our protocol, which would prevent users wanting to cheat on trying to search for collisions in the hash table by giving them a limited time between every echange.
 
-3. Trouver une solution pour remplacer le TTP par un programme, pour l'instant la piste qui a été entrepris c'était que sur chaque ordinateur, comme nous somme dans un réseau pair a pair, il y ai un programme de ttp et pour communiquer ils faudrait utiliser des protocoles de chiffrement asymetrique permettant une authentification et confidentialité lors de l'echange avec le TTP.
+3. Find the solution for replace TTP by the programme: for this moment our decision for this part is started TTP on each computer, as we use peer-to-peer network. Now there is the TTP programe in each computer but for communication it should use asymmetric encryption protocols which will complicated echange with TTP because it've go through the authentification and confidentiality.
