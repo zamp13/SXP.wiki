@@ -1,4 +1,4 @@
-# infoChooseTrent
+# InfoChooseTrent
 ## Role
 
 Le role de cette classe est de definir une structure permettant de stocke les messages recu durant l'echange du choix du TTP.
