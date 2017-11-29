@@ -5,4 +5,5 @@ This class test if the password and salt fills with the hash. There are 3 salts,
 
 ## ProtocolChooseTrentTest and ProtocolChooseTrentForTest
 
-Dans la class ProtocolChooseTrentTest va simuler une protocole entier et pour chaque partie de calcule ou de verification de hash avec les nombres et salts, il appel la class ProtocolChooseTrentForTest qui va effecteur tue tous les asserts correspondant a l'etape ou elle est appelée.
+Dans la class ProtocolChooseTrentTest va simuler un protocole entier en utilisant UserForTest qui simule un utilisateur .
+Pour chaque partie de calcule ou de verification de hash avec les nombres et salts, il appel la class ProtocolChooseTrentForTest qui va effecteur tous les asserts correspondant a l'etape ou elle est appelée.
